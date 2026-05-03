@@ -1,0 +1,15 @@
+Metadata-Version: 2.4
+Name: AI-MUSIC-COMPOSER
+Version: 0.1
+Author: Deepak Yadav
+Requires-Dist: streamlit
+Requires-Dist: music21
+Requires-Dist: python-dotenv
+Requires-Dist: langchain
+Requires-Dist: langchain_core
+Requires-Dist: langchain_community
+Requires-Dist: langchain_groq
+Requires-Dist: scipy
+Requires-Dist: synthesizer
+Dynamic: author
+Dynamic: requires-dist
