@@ -1,6 +1,5 @@
 .env
-.env/
-.env/local
 venv/
-AI_MUSIC_COMPOSER.egg-info/
-gcp-key.json
+__pycache__/
+*.pyc
+AI_MUSIC_COMPOSER.egg-info
